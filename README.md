@@ -1,19 +1,20 @@
 # Javascript-Interview-Questions
+
 A collection of important JavaScript interview questions and answers.
 
 ## Table of Contents
 
 ### ES6
 
-1. [What is ES6?](#what-is-es6)
-2. [What happens if two objects have the same property name?](#what-happens-if-two-objects-have-the-same-property-name)
-3. [Is Object.assign() a deep copy?](#is-objectassign-a-deep-copy)
-4. [What is the output of the Object.assign() example?](#what-is-the-output-of-the-objectassign-example)
-5. [What is the output of array destructuring?](#what-is-the-output-of-array-destructuring)
-6. [What is the output when skipping an array element?](#what-is-the-output-when-skipping-an-array-element)
-7. [What does the rest operator do here?](#what-does-the-rest-operator-do-here)
-8. [What is the output of the rest operator example?](#what-is-the-output-of-the-rest-operator-example)
-9. [What is the output of swapping two variables?](#what-is-the-output-of-swapping-two-variables)
+1. [What is ES6?](#1-what-is-es6)
+2. [What happens if two objects have the same property name?](#2-what-happens-if-two-objects-have-the-same-property-name)
+3. [Is Object.assign() a deep copy?](#3-is-objectassign-a-deep-copy)
+4. [What is the output of the Object.assign() example?](#4-what-is-the-output-of-the-objectassign-example)
+5. [What is the output of array destructuring?](#5-what-is-the-output-of-array-destructuring)
+6. [What is the output when skipping an array element?](#6-what-is-the-output-when-skipping-an-array-element)
+7. [What does the rest operator do here?](#7-what-does-the-rest-operator-do-here)
+8. [What is the output of the rest operator example?](#8-what-is-the-output-of-the-rest-operator-example)
+9. [What is the output of swapping two variables?](#9-what-is-the-output-of-swapping-two-variables)
 
 ---
 
